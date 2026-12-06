@@ -1,0 +1,41 @@
+{
+  "id": "blade-runner-command-center",
+  "title": "Blade Runner: Command Center",
+  "description": "Tactical Noir Command Center: exterior navigation with contextual info cards, full-width collapsible Resources, native settings shortcuts, embedded GM COMMS and standalone player communications.",
+  "version": "0.3.1",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/command-center.js",
+    "scripts/comms.js"
+  ],
+  "styles": [
+    "styles/command-center.css",
+    "styles/comms.css"
+  ],
+  "relationships": {
+    "recommends": [
+      {
+        "id": "blade-runner-unified-dock",
+        "type": "module",
+        "reason": "Registers the Command Center launcher through the Dock's supported action API."
+      },
+      {
+        "id": "blade-runner-common",
+        "type": "module",
+        "reason": "Inherits Tactical Noir shared theme tokens when available."
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "BR Development",
+      "url": "https://github.com/netmancer73/BR-Module-Releases"
+    }
+  ],
+  "url": "https://github.com/netmancer73/BR-Module-Releases",
+  "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/blade-runner-command-center/module.json",
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.1/blade-runner-command-center-v0.3.1.zip"
+}
