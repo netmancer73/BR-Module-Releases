@@ -1,8 +1,8 @@
 {
   "id": "blade-runner-command-center",
   "title": "Blade Runner: Command Center",
-  "description": "Tactical Noir Command Center: persistent titlebar controls, full-window background, folder counts, GM-only Item creation, custom Item Card integration and unified private-capable COMMS with SFX.",
-  "version": "0.3.6",
+  "description": "Tactical Noir Command Center: native directories, COMMS, shared SFX adapters and client-local preloading for all packaged UI sounds.",
+  "version": "0.3.7",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -38,5 +38,5 @@
   ],
   "url": "https://github.com/netmancer73/BR-Module-Releases",
   "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/blade-runner-command-center/module.json",
-  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.6/blade-runner-command-center-v0.3.6.zip"
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.7/blade-runner-command-center-v0.3.7.zip"
 }
