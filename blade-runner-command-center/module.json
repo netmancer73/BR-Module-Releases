@@ -1,8 +1,8 @@
 {
   "id": "blade-runner-command-center",
   "title": "Blade Runner: Command Center",
-  "description": "Native Foundry window controls, grouped Settings, contextual folder/Archive actions, scene previews, COMMS clear and unread alerts, docked active navigation.",
-  "version": "0.3.12",
+  "description": "COMMS confirmation and composer, stable Command Center geometry across viewport/sidebar changes, compact navigation with Palette, Overview dashboard and Scene hover fixes.",
+  "version": "0.3.13",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -38,5 +38,5 @@
   ],
   "url": "https://github.com/netmancer73/BR-Module-Releases",
   "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/blade-runner-command-center/module.json",
-  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.12/blade-runner-command-center-v0.3.12.zip"
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.13/blade-runner-command-center-v0.3.13.zip"
 }
