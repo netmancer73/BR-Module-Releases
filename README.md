@@ -6,13 +6,13 @@ This is a **release-only** repository. The source repository, development histor
 
 ## Blade Runner: Command Center
 
-- **Current pilot version:** `0.3.1`
+- **Current pilot version:** `0.3.2`
 - **Foundry VTT:** Version 14
 - **Published by:** BR Development
 - **Install / update manifest:** https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/blade-runner-command-center/module.json
-- **Version-pinned ZIP:** https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.1/blade-runner-command-center-v0.3.1.zip
+- **Version-pinned ZIP:** https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.2/blade-runner-command-center-v0.3.2.zip
 
-This is a pilot build. It passed source and packaging smoke tests but still needs live GM/player testing in Foundry/Forge. Foundry/Forge package updates are user-initiated; publication alone does not change a running instance.
+This is a correction pilot build. It passed syntax and COMMS privacy/whisper-routing tests but still needs live GM/player UI testing in Foundry/Forge. v0.3.1 remains available for rollback. Foundry/Forge package updates are user-initiated; publication alone does not change a running instance.
 
 ## Distribution policy
 
