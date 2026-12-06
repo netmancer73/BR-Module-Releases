@@ -1,8 +1,8 @@
 {
   "id": "blade-runner-command-center",
   "title": "Blade Runner: Command Center",
-  "description": "Command Center resilient Common UI Palette registration, native sidebar Visible/Collapsed/Hidden modes with automatic restoration, and existing Recovery, Media Director, COMMS and Settings integrations.",
-  "version": "0.3.16",
+  "description": "Command Center resilient Common UI Palette registration, native sidebar Visible/Collapsed/Hidden modes with automatic restoration, and existing Recovery, Media Director, COMMS and Settings integrations. R193.14a.14h: accepted Roll Engine messages preserve their native card format without a redundant Resolution Report header.",
+  "version": "0.3.17",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -38,5 +38,5 @@
   ],
   "url": "https://github.com/netmancer73/BR-Module-Releases",
   "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/blade-runner-command-center/module.json",
-  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.16/blade-runner-command-center-v0.3.16.zip"
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.17/blade-runner-command-center-v0.3.17.zip"
 }
