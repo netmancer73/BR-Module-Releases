@@ -6,13 +6,13 @@ This is a **release-only** repository. The source repository, development histor
 
 ## Blade Runner: Command Center
 
-- **Current pilot version:** `0.3.2`
+- **Current pilot version:** `0.3.3`
 - **Foundry VTT:** Version 14
 - **Published by:** BR Development
 - **Install / update manifest:** https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/blade-runner-command-center/module.json
-- **Version-pinned ZIP:** https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.2/blade-runner-command-center-v0.3.2.zip
+- **Version-pinned ZIP:** https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.3/blade-runner-command-center-v0.3.3.zip
 
-This is a correction pilot build. It passed syntax and COMMS privacy/whisper-routing tests but still needs live GM/player UI testing in Foundry/Forge. v0.3.1 remains available for rollback. Foundry/Forge package updates are user-initiated; publication alone does not change a running instance.
+This is a panel-recovery hotfix addressing v0.3.2 blank sections and missing header controls, with orange active navigation icons. It passed syntax, ZIP packaging, COMMS privacy/whisper-routing and shared layout regression checks, but still needs live GM/player UI testing in Foundry/Forge. v0.3.2 and v0.3.1 remain available for rollback. Foundry/Forge package updates are user-initiated; publication alone does not change a running instance.
 
 ## Distribution policy
 
