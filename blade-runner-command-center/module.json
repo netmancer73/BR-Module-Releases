@@ -1,8 +1,8 @@
 {
   "id": "blade-runner-command-center",
   "title": "Blade Runner: Command Center",
-  "description": "R193.14a.14i: native Tactical Noir skill-roll COMMS rendering, Palette as an embedded Command Center navigation section, GM/player Free Roll with Foundry v14 dice and visibility, and visible minimize-to-launcher/viewport width restore controls.",
-  "version": "0.3.18",
+  "description": "R193.14a.14j: unified COMMS sender identity and theme framing, correct Free Roll die geometry and modal footer, UI Orange COMMS dice launcher, and shared Common UI action-button styling across Resources, Archives, and Overview.",
+  "version": "0.3.19",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -40,5 +40,5 @@
   ],
   "url": "https://github.com/netmancer73/BR-Module-Releases",
   "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/blade-runner-command-center/module.json",
-  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.18/blade-runner-command-center-v0.3.18.zip"
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.19/blade-runner-command-center-v0.3.19.zip"
 }
