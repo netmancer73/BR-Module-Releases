@@ -1,8 +1,8 @@
 {
   "id": "blade-runner-command-center",
   "title": "Blade Runner: Command Center",
-  "description": "R193.14a.14r scoped COMMS maintenance: hide visual duplicate numeric success count only within COMMS while preserving authoritative Roll Engine data and outcome/push; consolidate Free Roll and Clear COMMS composer buttons to one UI Orange border / dark inset contract (orange dice, red trash), including hover/focus/disabled states and theme tokens. No gameplay, permissions, other modules, or Phase 3 changes.",
-  "version": "0.3.30",
+  "description": "R193.14a.14s: COMMS GM/player Free Roll and Clear History buttons use shared brcc-ctrl icon-action classes with sanitizer-safe fixed SVG outlines and Common UI Orange dark-inset theme contract; destructive glyph remains UI Red. Exempts shared actions from obsolete embedded reset and validates real production mount. Roll Engine cards, success count, gameplay and permissions unchanged. Phase 3 hover-card integration remains gated on current Character HUD owner source.",
+  "version": "0.3.31",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -40,5 +40,5 @@
   ],
   "url": "https://github.com/netmancer73/BR-Module-Releases",
   "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/blade-runner-command-center/module.json",
-  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.30/blade-runner-command-center-v0.3.30.zip"
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.31/blade-runner-command-center-v0.3.31.zip"
 }
