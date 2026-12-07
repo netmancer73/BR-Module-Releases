@@ -1,8 +1,8 @@
 {
   "id": "blade-runner-command-center",
   "title": "Blade Runner: Command Center",
-  "description": "R193.14a.14n staged COMMS phase 1: compact Tactical Noir HUD-style framed transmissions with contextual type icon and sender in the shared header, timestamps kept as metadata only, and dark inset/UI Orange composer action borders; Free Roll glyph stays orange and destructive Clear glyph red. Source rolls, whisper permissions, reports and menu SFX preserved; richer roll layout, whisper privacy treatment, Free Roll frames and hover cards deferred to later gated stages.",
-  "version": "0.3.26",
+  "description": "R193.14a.14o Phase 2 COMMS: discreet amber privacy frames, contextual Roll Engine-authored skill icons/outcome/push indicators where present, result-only technical grids, CSS sanitizer-safe D4–D100 Free Roll outlines and compact Status/Resolution presentation. Foundry rolls, whisper permissions, timestamps and SFX unchanged; Common UI hover cards remain Phase 3.",
+  "version": "0.3.27",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -40,5 +40,5 @@
   ],
   "url": "https://github.com/netmancer73/BR-Module-Releases",
   "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/blade-runner-command-center/module.json",
-  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.26/blade-runner-command-center-v0.3.26.zip"
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.27/blade-runner-command-center-v0.3.27.zip"
 }
