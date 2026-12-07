@@ -1,8 +1,8 @@
 {
   "id": "blade-runner-command-center",
   "title": "Blade Runner: Command Center",
-  "description": "R193.14a.14q verified Roll Engine v1.0.29 COMMS presentation adapter: exactly one SKILL/ATTACK header, native TECH/weapon title and dice intact, native PUSH USED reused within compact success/result area, no synthetic outcome/push badges, dice-only technical grid, Common UI semantic skill icon parity. No Roll Engine data, mechanics, permissions or Phase 3 hover changes.",
-  "version": "0.3.29",
+  "description": "R193.14a.14r scoped COMMS maintenance: hide visual duplicate numeric success count only within COMMS while preserving authoritative Roll Engine data and outcome/push; consolidate Free Roll and Clear COMMS composer buttons to one UI Orange border / dark inset contract (orange dice, red trash), including hover/focus/disabled states and theme tokens. No gameplay, permissions, other modules, or Phase 3 changes.",
+  "version": "0.3.30",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -40,5 +40,5 @@
   ],
   "url": "https://github.com/netmancer73/BR-Module-Releases",
   "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/blade-runner-command-center/module.json",
-  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.29/blade-runner-command-center-v0.3.29.zip"
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.30/blade-runner-command-center-v0.3.30.zip"
 }
