@@ -1,8 +1,8 @@
 {
   "id": "blade-runner-command-center",
   "title": "Blade Runner: Command Center",
-  "description": "R193.14a.14l Command Center stabilization: retire unreliable custom minimize/maximize controls; hide native sidebar and chat composer while Command Center owns the UI, with temporary native-tab access and restoration on close; align New File/Folder/Item glyphs to dark inset and UI Orange; route section transitions through dedicated menu-change SFX. COMMS reports and roll mechanics unchanged.",
-  "version": "0.3.24",
+  "description": "R193.14a.14m stabilization: hide Foundry v14 native chat form in its sidebar or notifications placement without affecting COMMS; use consistent theme-orange SVG file/folder/item creation glyphs over dark inset controls; restore the historical local navigation recording for menu-change rather than Media Director select-option. Real Chromium, SFX and smoke regression gates required. COMMS report/whisper redesign excluded; live Forge audio acceptance pending.",
+  "version": "0.3.25",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -40,5 +40,5 @@
   ],
   "url": "https://github.com/netmancer73/BR-Module-Releases",
   "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/blade-runner-command-center/module.json",
-  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.24/blade-runner-command-center-v0.3.24.zip"
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.25/blade-runner-command-center-v0.3.25.zip"
 }
