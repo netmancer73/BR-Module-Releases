@@ -1,8 +1,8 @@
 {
   "id": "blade-runner-command-center",
   "title": "Blade Runner: Command Center",
-  "description": "R193.14a.14k: Command Center window state rewrite — visible 41px Tactical Noir minibar, normal/maximized/restore geometry separation, native sidebar hidden while minimized, standard glyph-only controls, no native DialogV2 minimize/maximize calls. Other COMMS and Free Roll work unchanged.",
-  "version": "0.3.22",
+  "description": "R193.14a.14k.3 emergency crash guard: idempotent window header reconciliation, bounded observer response, real Chromium MutationObserver release-gate verification; preserves Character HUD-style 41px Command Center minibar, safe normal/maximized transitions, native sidebar hiding. Does not alter COMMS, Free Roll, or world data.",
+  "version": "0.3.23",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -40,5 +40,5 @@
   ],
   "url": "https://github.com/netmancer73/BR-Module-Releases",
   "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/blade-runner-command-center/module.json",
-  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.22/blade-runner-command-center-v0.3.22.zip"
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.23/blade-runner-command-center-v0.3.23.zip"
 }
