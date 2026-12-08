@@ -1,0 +1,62 @@
+{
+  "id": "blade-runner-combat-manager",
+  "title": "Blade Runner: Combat Manager",
+  "description": "R173: R171 presentation port with live native combat bridge R174: combat preparation, theme isolation, accepted action tracking, and media integration. R175: production stabilization and Media Director integration. R176: carousel preparation and portrait event corrections, injury header restoration, shared Media Director UI and cinematic banners. R177: Automatic committed movement, anchored carousel, portrait overflow and shared combat confirmations. R178: roll engine integration and UI corrections. R183: Combat HUD migration and transactional combat interactions. R184: shared action menu migration, direct attack routing and completed movement accounting. R186: contextual roller initialization, combat menu cleanup and action-state safeguards. R187: full HUD composition, compact weapon selector, shared roll controls and worn armor hover cards. R188: portrait-state sizing/tint corrections and menu-state banner synchronization. R189: full combat inventory, standalone USE, melee reach, thrown explosives routing, color/animation and ranged situational metadata. R190: free physical transfers, action lockout, finalization-driven animated return, Action Used status. R191: reliable committed voluntary movement tracking, including v14 API and preUpdate fallback. R192.1: correct native grenade Explosion attack selection, preflight, and off-scene GM blast handoff. R192.2: custom BR Roll Engine thrown explosives with GM-verified blast handoff.",
+  "version": "2.1.40",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "blade-runner",
+        "type": "system"
+      }
+    ],
+    "requires": [
+      {
+        "id": "yze-combat",
+        "type": "module"
+      },
+      {
+        "id": "blade-runner-common",
+        "type": "module",
+        "compatibility": {
+          "minimum": "0.5.48"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "blade-runner-chase-director",
+        "type": "module"
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/target-reticle.js",
+    "scripts/status.js",
+    "scripts/gas.js",
+    "scripts/blast.js",
+    "scripts/manager.js",
+    "scripts/gm-tools.js",
+    "scripts/combat-rules.js",
+    "scripts/live-carousel.js"
+  ],
+  "styles": [
+    "styles/combat-manager.css",
+    "styles/combat-rules.css",
+    "styles/live-carousel.css"
+  ],
+  "socket": true,
+  "authors": [
+    {
+      "name": "BR Development",
+      "url": "https://github.com/netmancer73/BR-Module-Releases"
+    }
+  ],
+  "url": "https://github.com/netmancer73/BR-Module-Releases",
+  "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/blade-runner-combat-manager/module.json",
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-combat-manager-v2.1.40/blade-runner-combat-manager-v2.1.40.zip"
+}
