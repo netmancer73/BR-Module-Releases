@@ -1,0 +1,42 @@
+{
+  "id": "blade-runner-roll-engine",
+  "title": "Blade Runner: Roll Engine",
+  "description": "R193.14a.22: restore direct Attack Roll target selection and retain shared window header across attack configuration updates. Existing roll, Push and resolution mechanics unchanged. R193.14a.23: shared Gold headers, compact target/profile dropdowns and semantic modifier controls. R193.14a.24: explicit structural Gold roles, shared Combat HUD target selector and semantic modifier ownership. Fixed automatic range and cover modifier state and dice contribution. Derived Crit Die display and ranged modifier integrity.",
+  "version": "1.0.34",
+  "authors": [
+    {
+      "name": "BR Development",
+      "url": "https://github.com/netmancer73/BR-Module-Releases"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "blade-runner",
+        "type": "system"
+      }
+    ],
+    "requires": [
+      {
+        "id": "blade-runner-common",
+        "type": "module",
+        "compatibility": {
+          "minimum": "0.5.80"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/roller.js"
+  ],
+  "styles": [
+    "styles/roller.css"
+  ],
+  "url": "https://github.com/netmancer73/BR-Module-Releases",
+  "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/blade-runner-roll-engine/module.json",
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-roll-engine-v1.0.34/blade-runner-roll-engine-v1.0.34.zip"
+}
