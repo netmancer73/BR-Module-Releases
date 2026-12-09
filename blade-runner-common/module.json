@@ -1,0 +1,55 @@
+{
+  "id": "blade-runner-common",
+  "title": "Blade Runner: Common UI and Events",
+  "description": "R173: approved combat tracker palette refresh without duplicate header controls R174: combat preparation, theme isolation, accepted action tracking, and media integration. R175: production stabilization and Media Director integration. R176: carousel preparation and portrait event corrections, injury header restoration, shared Media Director UI and cinematic banners. R177: Shared anchored window position and combat confirmation foundations. R178: roll engine integration and UI corrections. R186: contextual roller initialization, combat menu cleanup and action-state safeguards. R190: unified miniature turn banners and coordinated state animations. R193.3: Window Reveal prototype lab P2 with directional construction, independent patterns, and complete Micro region coverage; no production HUD enrollment. R193.4: Scope-safe runtime preview CSS injection repairs Foundry lab layout; production window reveal remains opt-in. R193.5: Micro structural-only wireframes and directional text-mask reveals; Full and Compact unchanged. R193.6: Micro suppresses construction traces around item-detail text regions and metadata tags while retaining actual card/art/controls. R193.7: optional hinged Origami Unfold style and geometric segmented glyph assembly for major headers in Window Reveal Lab P5; no production enrollment. R193.8: genuine nested hinge-connected unfolding and finer stroke-level glyph assembly; no production HUD enrollment. R193.9: origami geometry constrained to target and per-facet native UI exposure; isolated header-only glyph test. R193.10: anchored in-place glyph stroke reconstruction with exact complete coverage and no last-frame full-text swap; no production HUD enrollment. R193.11: character-level moving glyph fragments; no masks opening in place or final word swap; header-only lab defaults enabled; no production enrollment. R193.12: opt-in origami surface construction starts with blank HUD; fold facets establish the real footprint, progressive native content clipping, lab comparison/diagnostics controls; R193.11 glyph preserved. R193.13: production construction adapter with progressive wireframe surface formation, opt-in visual settings and Character HUD pilot. No Universal HUD conversion. R193.14a: connected progressive Wireframe geometry; no pre-drawn outer perimeter or pre-rendered native panel flash; exception-safe cleanup. Origami and glyph assembly preserved. R193.14a.1: production construction refresh/resize protection, physical HUD deconstruction to mini-bar, GM world profiles for minimize/restore, and diagnostics. R193.14a.2: GM-authoritative single-toggle HUD construction configuration, independent Close profile, and explicit diagnostic/test behavior. R193.14a.3: production HUD native-root clip reveal; no detached painted surface. R193.14a.4: production CSS parity and inline native-HUD clip geometry with browser test coverage. R193.14a.5: sidebar-safe contained HUD trace and inset-only live reveal; production fallback leaves the game interface intact. R193.14a.6 lab parity: connected wireframe cells and folding origami reveal native HUD pixels via contained alpha mask. R193.14a.7: shelve HUD WinCon and introduce opt-in GM-controlled native Skill Roll pilot using lab engine, content-only containment. R193.14a.9: separate Wireframe and Origami tabs with independently preserved roll-pilot profiles and unsaved in-window preview. R193.14a.15: embeddable theme picker for Command Center with live module-scoped preview and world-setting persistence. R193.14a.16: shared Item hover-card damage/critical label baseline and centered damage value; original two tile layout and full-size critical die preserved. R193.14a.23: opt-in shared semantic Gold header roles. R193.14a.24: explicit structural Gold roles, shared Combat HUD target selector and semantic modifier ownership. Gold action/move used banners; existing motion and End Turn semantics retained.",
+  "version": "0.5.80",
+  "authors": [
+    {
+      "name": "BR Development",
+      "url": "https://github.com/netmancer73/BR-Module-Releases"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "blade-runner",
+        "type": "system"
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/common.js"
+  ],
+  "styles": [
+    "styles/common.css",
+    "styles/themes.css",
+    "styles/tactical-noir.css",
+    "styles/noir-components.css",
+    "styles/header-utility-orange.css",
+    "styles/noir-production-r142.css",
+    "styles/tactical-noir-r1422.css",
+    "styles/tactical-noir-r1423.css",
+    "styles/tactical-noir-r1426.css",
+    "styles/module-window-header.css",
+    "styles/common-ui-foundation-r143.css",
+    "styles/item-hover-card-r1447.css",
+    "styles/dialog-foundation-r1449.css",
+    "styles/typography-r1458.css",
+    "styles/compact-actions-r146.css",
+    "styles/suite-surface-r1473.css",
+    "styles/context-accents.css",
+    "styles/turn-banners.css",
+    "styles/window-construction.css",
+    "styles/window-construction-preview.css",
+    "styles/skill-roll-pilot.css",
+    "styles/header-gold-contract.css",
+    "styles/combat-target-selector.css"
+  ],
+  "url": "https://github.com/netmancer73/BR-Module-Releases",
+  "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/blade-runner-common/module.json",
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-common-v0.5.80/blade-runner-common-v0.5.80.zip"
+}
