@@ -1,8 +1,8 @@
 {
   "id": "blade-runner-command-center",
   "title": "Blade Runner: Command Center",
-  "description": "R193.14a.16: Common UI owner-authorized rich thumbnail hover previews for Command Center Resources Items, with keyboard focus and safe preview lifecycle while preserving Scene thumbnails and Item Card activation. Track logical action hover identity to prevent repeated sounds after DOM rerenders. Requires Common UI v0.5.76 for native shared Item view projection; degrades to safe Item title/image/description on older renderer. All roll/comms/whisper and gameplay mechanics retained. R193.14a.17: full Item row hover (text, blank space and icon-only docs), and Character HUD-owned world Item Card bridge with ready-order fallback; existing card design unchanged. R193.14a.18: standard orange // SYSTEM CONTROL subheading retaining green status LED at narrow widths, all CC hover audio silent, hover-card visual behavior unchanged.",
-  "version": "0.3.35",
+  "description": "R193.14a.16: Common UI owner-authorized rich thumbnail hover previews for Command Center Resources Items, with keyboard focus and safe preview lifecycle while preserving Scene thumbnails and Item Card activation. Track logical action hover identity to prevent repeated sounds after DOM rerenders. Requires Common UI v0.5.76 for native shared Item view projection; degrades to safe Item title/image/description on older renderer. All roll/comms/whisper and gameplay mechanics retained. R193.14a.17: full Item row hover (text, blank space and icon-only docs), and Character HUD-owned world Item Card bridge with ready-order fallback; existing card design unchanged. R193.14a.18: standard orange // SYSTEM CONTROL subheading retaining green status LED at narrow widths, all CC hover audio silent, hover-card visual behavior unchanged. Phase 1 Combat Manager report categories and presentation bridge.",
+  "version": "0.3.36",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -40,5 +40,5 @@
   ],
   "url": "https://github.com/netmancer73/BR-Module-Releases",
   "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/blade-runner-command-center/module.json",
-  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.35/blade-runner-command-center-v0.3.35.zip"
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.3.36/blade-runner-command-center-v0.3.36.zip"
 }
