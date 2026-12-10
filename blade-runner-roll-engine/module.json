@@ -1,8 +1,8 @@
 {
   "id": "blade-runner-roll-engine",
   "title": "Blade Runner: Roll Engine",
-  "description": "R193.14a.22: restore direct Attack Roll target selection and retain shared window header across attack configuration updates. Existing roll, Push and resolution mechanics unchanged. R193.14a.23: shared Gold headers, compact target/profile dropdowns and semantic modifier controls. R193.14a.24: explicit structural Gold roles, shared Combat HUD target selector and semantic modifier ownership. Fixed automatic range and cover modifier state and dice contribution. Derived Crit Die display and ranged modifier integrity. Visible selectable attack profile cards. Exchange-aware custom counterattack roll. Report and weapon-selection presentation stabilization. Combat report and condition stabilization; compact weapon snapshots and shared presentation, as applicable. R194: combat workflow and HUD presentation stabilization. R195: consistent unavailable modifier locks and UI Gold effective modifier icon.",
-  "version": "1.0.39",
+  "description": "R193.14a.22: restore direct Attack Roll target selection and retain shared window header across attack configuration updates. Existing roll, Push and resolution mechanics unchanged. R193.14a.23: shared Gold headers, compact target/profile dropdowns and semantic modifier controls. R193.14a.24: explicit structural Gold roles, shared Combat HUD target selector and semantic modifier ownership. Fixed automatic range and cover modifier state and dice contribution. Derived Crit Die display and ranged modifier integrity. Visible selectable attack profile cards. Exchange-aware custom counterattack roll. Report and weapon-selection presentation stabilization. Combat report and condition stabilization; compact weapon snapshots and shared presentation, as applicable. R194: combat workflow and HUD presentation stabilization. R195: consistent unavailable modifier locks and UI Gold effective modifier icon. R198: unified modifier states and section glyphs, inline Visibility, persistent roll footer, compact typography and removal of redundant controls.",
+  "version": "1.0.40",
   "authors": [
     {
       "name": "BR Development",
@@ -25,7 +25,7 @@
         "id": "blade-runner-common",
         "type": "module",
         "compatibility": {
-          "minimum": "0.5.82"
+          "minimum": "0.5.83"
         }
       }
     ]
@@ -38,5 +38,5 @@
   ],
   "url": "https://github.com/netmancer73/BR-Module-Releases",
   "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/blade-runner-roll-engine/module.json",
-  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-roll-engine-v1.0.39/blade-runner-roll-engine-v1.0.39.zip"
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-roll-engine-v1.0.40/blade-runner-roll-engine-v1.0.40.zip"
 }
