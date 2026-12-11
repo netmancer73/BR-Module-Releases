@@ -1,8 +1,8 @@
 {
   "id": "blade-runner-command-center",
   "title": "Blade Runner: Command Center",
-  "description": "Unified GM and player Command Center: role-aware directory and native settings access, shared COMMS, auto-start and native sidebar recovery, Items By Type and Actors A–Z with complete paginated results, Gold navigation and Item counts, artwork-only Item and full-row Actor previews. Preserves native document permissions, existing GM tools and owner-authored combat/roll reports.",
-  "version": "0.4.0",
+  "description": "Complete GM/player Command Center directory trees, personal player palette, shared UI Gold counts, default COMMS, incremental 40-message history, viewport-first native cards, durable unread watermark and safe lifecycle.",
+  "version": "0.4.1",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -28,7 +28,10 @@
       {
         "id": "blade-runner-common",
         "type": "module",
-        "reason": "Inherits Tactical Noir shared theme tokens when available."
+        "reason": "Common UI 0.5.84 owns the personal Command Center palette and shared theme tokens; CC remains usable if the optional owner is unavailable.",
+        "compatibility": {
+          "minimum": "0.5.84"
+        }
       }
     ]
   },
@@ -40,5 +43,5 @@
   ],
   "url": "https://github.com/netmancer73/BR-Module-Releases",
   "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/blade-runner-command-center/module.json",
-  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.4.0/blade-runner-command-center-v0.4.0.zip"
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/blade-runner-command-center-v0.4.1/blade-runner-command-center-v0.4.1.zip"
 }
