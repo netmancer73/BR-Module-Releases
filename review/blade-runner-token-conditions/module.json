@@ -1,0 +1,38 @@
+{
+  "id": "blade-runner-token-conditions",
+  "title": "Blade Runner: Token Conditions",
+  "description": "R201 REVIEW ONLY — R201 candidate: authoritative custom Dead, compound death receipts, explicit GM reversal and preserved Crawling ownership. R201 review: integrated combat, injury care and transaction stabilization.",
+  "version": "1.1.10",
+  "authors": [
+    {
+      "name": "Custom module"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "blade-runner",
+        "type": "system"
+      }
+    ],
+    "recommends": [
+      {
+        "id": "blade-runner-combat-manager",
+        "type": "module"
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/token-conditions.js"
+  ],
+  "styles": [
+    "styles/token-conditions.css"
+  ],
+  "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/review/blade-runner-token-conditions/module.json",
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/r201-review-c2625a88132b/blade-runner-token-conditions-v1.1.10.zip",
+  "url": "https://github.com/netmancer73/BR-Module-Releases"
+}

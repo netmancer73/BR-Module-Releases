@@ -1,0 +1,42 @@
+{
+  "id": "blade-runner-inventory-manager",
+  "title": "Blade Runner: Inventory Manager",
+  "description": "R201 REVIEW ONLY — R142.9 respect single chat portrait ownership with Common UI/Chat Portrait R183: Combat HUD migration and transactional combat interactions. R201 review: integrated combat, injury care and transaction stabilization.",
+  "version": "1.2.21",
+  "authors": [
+    {
+      "name": "Custom module"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "blade-runner",
+        "type": "system"
+      }
+    ],
+    "recommends": [
+      {
+        "id": "blade-runner-character-hud",
+        "type": "module"
+      },
+      {
+        "id": "blade-runner-recovery",
+        "type": "module"
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/inventory.js"
+  ],
+  "styles": [
+    "styles/inventory.css"
+  ],
+  "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/review/blade-runner-inventory-manager/module.json",
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/r201-review-c2625a88132b/blade-runner-inventory-manager-v1.2.21.zip",
+  "url": "https://github.com/netmancer73/BR-Module-Releases"
+}

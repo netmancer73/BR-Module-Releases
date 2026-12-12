@@ -1,0 +1,33 @@
+{
+  "id": "blade-runner-recovery",
+  "title": "Blade Runner: Recovery and Shift Tracker",
+  "description": "R201 REVIEW ONLY — R142.8 chat avatar bridge to shared Common UI; Shift Tracker layout unchanged R201 review: integrated combat, injury care and transaction stabilization.",
+  "version": "4.5.4",
+  "authors": [
+    {
+      "name": "Custom module"
+    }
+  ],
+  "compatibility": {
+    "minimum": "12",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/recovery.js"
+  ],
+  "styles": [
+    "styles/recovery.css"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "blade-runner",
+        "type": "system"
+      }
+    ]
+  },
+  "socket": true,
+  "manifest": "https://raw.githubusercontent.com/netmancer73/BR-Module-Releases/main/review/blade-runner-recovery/module.json",
+  "download": "https://github.com/netmancer73/BR-Module-Releases/releases/download/r201-review-c2625a88132b/blade-runner-recovery-v4.5.4.zip",
+  "url": "https://github.com/netmancer73/BR-Module-Releases"
+}
